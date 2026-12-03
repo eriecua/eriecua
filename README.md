@@ -120,14 +120,6 @@
 
 ---
 
-## 📬 Contact
-
-- Email: tu@email.com
-- LinkedIn: linkedin.com/in/tu-perfil
-- GitHub: github.com/eriecua
-
----
-
 <div align="center">
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=eriecua&show_icons=true&hide_border=true&theme=radical)
