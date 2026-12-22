@@ -22,8 +22,8 @@ jobs:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
           USER_NAME: eriecua
       - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Erick Moreno"
+          git config user.email "296335627+eriecua@users.noreply.github.com"
           git add dark_mode.svg light_mode.svg
           git diff --cached --quiet || git commit -m "Actualizar perfil"
           git push
