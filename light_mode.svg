@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Erick Moreno GitHub profile">
+  <ns0:rect width="900" height="520" rx="18" fill="#f6f8fa" />
+  <ns0:rect x="18" y="18" width="864" height="484" rx="12" fill="#ffffff" stroke="#d0d7de" />
+  <ns0:text x="58" y="82" fill="#24292f" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="38" font-weight="700">Erick Moreno</ns0:text>
+  <ns0:text x="58" y="118" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18">Python Developer | Data Engineer | Automation &amp; Analytics</ns0:text>
+  <ns0:line x1="58" y1="150" x2="842" y2="150" stroke="#d8dee4" />
+  <ns0:text x="58" y="195" fill="#24292f" font-family="monospace" font-size="17">PROFILE</ns0:text>
+  <ns0:text x="58" y="225" fill="#57606a" font-family="monospace" font-size="16">Age:</ns0:text>
+  <ns0:text id="age_data" x="420" y="225" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">25 years</ns0:text>
+  <ns0:text id="age_data_dots" x="430" y="225" fill="#8c959f" font-family="monospace" font-size="16"> ............ </ns0:text>
+  <ns0:text x="58" y="255" fill="#57606a" font-family="monospace" font-size="16">Repositories:</ns0:text>
+  <ns0:text id="repo_data" x="420" y="255" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">14</ns0:text>
+  <ns0:text id="repo_data_dots" x="430" y="255" fill="#8c959f" font-family="monospace" font-size="16"> .................. </ns0:text>
+  <ns0:text x="58" y="285" fill="#57606a" font-family="monospace" font-size="16">Stars received:</ns0:text>
+  <ns0:text id="star_data" x="420" y="285" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">1</ns0:text>
+  <ns0:text id="star_data_dots" x="430" y="285" fill="#8c959f" font-family="monospace" font-size="16"> ................... </ns0:text>
+  <ns0:text x="58" y="315" fill="#57606a" font-family="monospace" font-size="16">Followers:</ns0:text>
+  <ns0:text id="follower_data" x="420" y="315" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">0</ns0:text>
+  <ns0:text id="follower_data_dots" x="430" y="315" fill="#8c959f" font-family="monospace" font-size="16"> ................... </ns0:text>
+  <ns0:text x="58" y="345" fill="#57606a" font-family="monospace" font-size="16">Contributions:</ns0:text>
+  <ns0:text id="contrib_data" x="420" y="345" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">0</ns0:text>
+  <ns0:text id="contrib_data_dots" x="430" y="345" fill="#8c959f" font-family="monospace" font-size="16"> ................... </ns0:text>
+  <ns0:text x="58" y="375" fill="#57606a" font-family="monospace" font-size="16">Commits this year:</ns0:text>
+  <ns0:text id="commit_data" x="420" y="375" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">197</ns0:text>
+  <ns0:text id="commit_data_dots" x="430" y="375" fill="#8c959f" font-family="monospace" font-size="16"> ................. </ns0:text>
+  <ns0:text x="58" y="405" fill="#57606a" font-family="monospace" font-size="16">Lines of code:</ns0:text>
+  <ns0:text id="loc_data" x="420" y="405" fill="#0969da" font-family="monospace" font-size="16" text-anchor="end">1,696,728</ns0:text>
+  <ns0:text id="loc_data_dots" x="430" y="405" fill="#8c959f" font-family="monospace" font-size="16"> ........... </ns0:text>
+  <ns0:text x="58" y="470" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15">Data extraction · ETL · BI · Automation · Reporting</ns0:text>
+</ns0:svg>
