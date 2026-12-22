@@ -19,7 +19,7 @@ jobs:
       - run: pip install Pillow requests
       - run: python today.py
         env:
-          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
           USER_NAME: eriecua
       - run: |
           git config user.name "github-actions[bot]"
