@@ -235,10 +235,18 @@ def update_svg(path, ascii_lines, stats):
     open(path, "w", encoding="utf-8").write(svg)
 
 
+def stats_fallback():
+       try:
+          return github_stats()
+    except Exception as err:
+        print("GraphQL falló, usando API pública autenticada:", err)
+        return public_stats()
+
+
 if __name__ == "__main__":
     lines = avatar_ascii()
     if TOKEN:
-        stats = github_stats()
+        stats = stats_fallback()
     else:
         # Sin token igual se llenan repos y commits con la API
         # pública; si GitHub limita la IP, se conserva lo que haya.
@@ -250,3 +258,8 @@ if __name__ == "__main__":
     for name in ("dark_mode.svg", "light_mode.svg"):
         update_svg(name, lines, stats)
     print("Perfil actualizado:", stats or "solo ASCII")
+
+
+
+
+
