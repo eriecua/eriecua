@@ -65,8 +65,8 @@ text, tspan {white-space: pre;}
 <ns0:tspan x="390" y="390" class="cc" fill="#6e7781">. </ns0:tspan>
 <ns0:tspan x="390" y="410">- GitHub Stats --------------------------------------------—-</ns0:tspan>
 <ns0:tspan x="390" y="430"><ns0:tspan class="cc" fill="#6e7781">. </ns0:tspan><ns0:tspan class="key" fill="#953800">Repos</ns0:tspan>:<ns0:tspan class="cc" id="dots_repos" fill="#6e7781"> ................................................ </ns0:tspan><ns0:tspan class="value" id="stat_repos" fill="#0a3069">13</ns0:tspan></ns0:tspan>
-<ns0:tspan x="390" y="450" id="row_commits" />
-<ns0:tspan x="390" y="470" id="row_loc" />
+<ns0:tspan x="390" y="450" id="row_commits"></ns0:tspan>
+<ns0:tspan x="390" y="470" id="row_loc"></ns0:tspan>
 <ns0:tspan x="390" y="490" />
 <ns0:tspan x="390" y="510" />
 </ns0:text>
