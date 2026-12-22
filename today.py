@@ -236,8 +236,8 @@ def update_svg(path, ascii_lines, stats):
 
 
 def stats_fallback():
-       try:
-          return github_stats()
+    try:
+       return github_stats()
     except Exception as err:
         print("GraphQL falló, usando API pública autenticada:", err)
         return public_stats()
