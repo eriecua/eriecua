@@ -198,7 +198,7 @@ def stat_line(svg, key, value):
 
 
 def update_svg(path, ascii_lines, stats):
-    svg = open(path, encoding="utf-8").read()
+    svg = open(path, encoding="utf-8").read().replace("<ns0:", "<").replace("</ns0:", "</").replace("xmlns:ns0=", "xmlns=")
     # Reemplaza las 25 filas del bloque ASCII (x=15).
     rows = iter(ascii_lines)
     svg = re.sub(
