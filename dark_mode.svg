@@ -1,31 +1,73 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Erick Moreno GitHub profile">
-  <ns0:rect width="900" height="520" rx="18" fill="#0d1117" />
-  <ns0:rect x="18" y="18" width="864" height="484" rx="12" fill="#161b22" stroke="#30363d" />
-  <ns0:text x="58" y="82" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="38" font-weight="700">Erick Moreno</ns0:text>
-  <ns0:text x="58" y="118" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18">Python Developer | Data Engineer | Automation &amp; Analytics</ns0:text>
-  <ns0:line x1="58" y1="150" x2="842" y2="150" stroke="#30363d" />
-  <ns0:text x="58" y="195" fill="#f0f6fc" font-family="monospace" font-size="17">PROFILE</ns0:text>
-  <ns0:text x="58" y="225" fill="#8b949e" font-family="monospace" font-size="16">Age:</ns0:text>
-  <ns0:text id="age_data" x="420" y="225" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">25 years</ns0:text>
-  <ns0:text id="age_data_dots" x="430" y="225" fill="#6e7681" font-family="monospace" font-size="16"> ............ </ns0:text>
-  <ns0:text x="58" y="255" fill="#8b949e" font-family="monospace" font-size="16">Repositories:</ns0:text>
-  <ns0:text id="repo_data" x="420" y="255" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">14</ns0:text>
-  <ns0:text id="repo_data_dots" x="430" y="255" fill="#6e7681" font-family="monospace" font-size="16"> .................. </ns0:text>
-  <ns0:text x="58" y="285" fill="#8b949e" font-family="monospace" font-size="16">Stars received:</ns0:text>
-  <ns0:text id="star_data" x="420" y="285" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">1</ns0:text>
-  <ns0:text id="star_data_dots" x="430" y="285" fill="#6e7681" font-family="monospace" font-size="16"> ................... </ns0:text>
-  <ns0:text x="58" y="315" fill="#8b949e" font-family="monospace" font-size="16">Followers:</ns0:text>
-  <ns0:text id="follower_data" x="420" y="315" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">0</ns0:text>
-  <ns0:text id="follower_data_dots" x="430" y="315" fill="#6e7681" font-family="monospace" font-size="16"> ................... </ns0:text>
-  <ns0:text x="58" y="345" fill="#8b949e" font-family="monospace" font-size="16">Contributions:</ns0:text>
-  <ns0:text id="contrib_data" x="420" y="345" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">0</ns0:text>
-  <ns0:text id="contrib_data_dots" x="430" y="345" fill="#6e7681" font-family="monospace" font-size="16"> ................... </ns0:text>
-  <ns0:text x="58" y="375" fill="#8b949e" font-family="monospace" font-size="16">Commits this year:</ns0:text>
-  <ns0:text id="commit_data" x="420" y="375" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">197</ns0:text>
-  <ns0:text id="commit_data_dots" x="430" y="375" fill="#6e7681" font-family="monospace" font-size="16"> ................. </ns0:text>
-  <ns0:text x="58" y="405" fill="#8b949e" font-family="monospace" font-size="16">Lines of code:</ns0:text>
-  <ns0:text id="loc_data" x="420" y="405" fill="#58a6ff" font-family="monospace" font-size="16" text-anchor="end">1,696,728</ns0:text>
-  <ns0:text id="loc_data_dots" x="430" y="405" fill="#6e7681" font-family="monospace" font-size="16"> ........... </ns0:text>
-  <ns0:text x="58" y="470" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15">Data extraction · ETL · BI · Automation · Reporting</ns0:text>
-</ns0:svg>
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" font-size="16px">
+<style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.key {fill: #ffa657;}
+.value {fill: #a5d6ff;}
+.addColor {fill: #3fb950;}
+.delColor {fill: #f85149;}
+.cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="530px" fill="#161b22" rx="15"/>
+<text x="15" y="30" fill="#c9d1d9" class="ascii">
+<tspan x="15" y="30">                                      </tspan>
+<tspan x="15" y="50">                   ::                 </tspan>
+<tspan x="15" y="70">              :-==*#*#***+:           </tspan>
+<tspan x="15" y="90">            :*$@@%@@@@@@@@$+-         </tspan>
+<tspan x="15" y="110">          .&amp;%@@@@@@@@@@@@@@@@+        </tspan>
+<tspan x="15" y="130">         .&amp;%%@%%$$$$$$$$%@@@@@*       </tspan>
+<tspan x="15" y="150">        .#%%%$&amp;*++=+++**&amp;$%@@@@-      </tspan>
+<tspan x="15" y="170">        =%%#+=----====+*&amp;#$$@@@+      </tspan>
+<tspan x="15" y="190">        +$$*****+--==*&amp;$$%%$%@@#      </tspan>
+<tspan x="15" y="210">        +#**+=++=--+&amp;##&amp;**&amp;#$$@$      </tspan>
+<tspan x="15" y="230">        +*--:=*&amp;+--*$$$&amp;&amp;&amp;#&amp;##@*      </tspan>
+<tspan x="15" y="250">        -=:=*#$#+-=*#$$$%%%$#&amp;$:      </tspan>
+<tspan x="15" y="270">        .---===-:--+&amp;###&amp;&amp;&amp;&amp;#&amp;*       </tspan>
+<tspan x="15" y="290">        .:::::::-*-*$##&amp;****&amp;&amp;+.      </tspan>
+<tspan x="15" y="310">       --:::::----=+&amp;#&amp;&amp;*+**&amp;&amp;&amp;#:     </tspan>
+<tspan x="15" y="330">       --::::::--=+**&amp;&amp;&amp;***&amp;&amp;&amp;#$:     </tspan>
+<tspan x="15" y="350">       .-:::::-+***&amp;&amp;#$#&amp;&amp;&amp;&amp;#&amp;#&amp;      </tspan>
+<tspan x="15" y="370">        ::::::-==++*&amp;#$#&amp;&amp;&amp;###&amp;:      </tspan>
+<tspan x="15" y="390">         .------=+***&amp;&amp;&amp;&amp;&amp;###+        </tspan>
+<tspan x="15" y="410">          :---:::--=+**&amp;####+         </tspan>
+<tspan x="15" y="430">           -==--:-==+*&amp;####*          </tspan>
+<tspan x="15" y="450">           --===++**&amp;&amp;####$+          </tspan>
+<tspan x="15" y="470">          +-----=+*&amp;&amp;######&amp;:         </tspan>
+<tspan x="15" y="490">        :#$=:-----=+&amp;######%%*        </tspan>
+<tspan x="15" y="510">      :*$%&amp;&amp;::----=+&amp;###&amp;#$$%@&amp;:      </tspan>
+</text>
+<text x="390" y="30" fill="#c9d1d9">
+<tspan x="390" y="30">erick@github ----------------------------------------------—-</tspan>
+<tspan x="390" y="50"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Nombre</tspan>:<tspan class="cc" fill="#616e7f"> ..................................... </tspan><tspan class="value" fill="#a5d6ff">Erick Moreno</tspan></tspan>
+<tspan x="390" y="70"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Rol</tspan>:<tspan class="cc" fill="#616e7f"> ................................ </tspan><tspan class="value" fill="#a5d6ff">Ingeniero Industrial</tspan></tspan>
+<tspan x="390" y="90"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Enfoque</tspan>:<tspan class="cc" fill="#616e7f"> ............................... </tspan><tspan class="value" fill="#a5d6ff">Analista de Datos</tspan></tspan>
+<tspan x="390" y="110"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Uptime</tspan>.<tspan class="key" fill="#ffa657">GitHub</tspan>:<tspan class="cc" id="dots_uptime" fill="#616e7f"> .......................... </tspan><tspan class="value" id="stat_uptime" fill="#a5d6ff">5 meses, 28 días</tspan></tspan>
+<tspan x="390" y="130"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Formación</tspan>:<tspan class="cc" fill="#616e7f"> ...................... </tspan><tspan class="value" fill="#a5d6ff">Universidad de Guayaquil</tspan></tspan>
+<tspan x="390" y="150"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Graduación</tspan>:<tspan class="cc" fill="#616e7f"> ......................................... </tspan><tspan class="value" fill="#a5d6ff">2025</tspan></tspan>
+<tspan x="390" y="170" class="cc" fill="#616e7f">. </tspan>
+<tspan x="390" y="190"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Lenguajes</tspan>.<tspan class="key" fill="#ffa657">Programación</tspan>:<tspan class="cc" fill="#616e7f"> ...................... </tspan><tspan class="value" fill="#a5d6ff">SQL, Python</tspan></tspan>
+<tspan x="390" y="210"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Software</tspan>:<tspan class="cc" fill="#616e7f"> .......................... </tspan><tspan class="value" fill="#a5d6ff">Power BI, SQL, Python</tspan></tspan>
+<tspan x="390" y="230"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Certificación</tspan>:<tspan class="cc" fill="#616e7f"> .................... </tspan><tspan class="value" fill="#a5d6ff">DataCamp SQL Associate</tspan></tspan>
+<tspan x="390" y="250"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Idiomas</tspan>:<tspan class="cc" fill="#616e7f"> .............................. </tspan><tspan class="value" fill="#a5d6ff">Español, Inglés B1</tspan></tspan>
+<tspan x="390" y="270"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Ubicación</tspan>:<tspan class="cc" fill="#616e7f"> ........................ </tspan><tspan class="value" fill="#a5d6ff">Santo Domingo, Ecuador</tspan></tspan>
+<tspan x="390" y="290"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Hobbies</tspan>:<tspan class="cc" fill="#616e7f"> ....................... </tspan><tspan class="value" fill="#a5d6ff">Box, lectura, videojuegos</tspan></tspan>
+<tspan x="390" y="310" class="cc" fill="#616e7f">. </tspan>
+<tspan x="390" y="330">- Contacto ------------------------------------------------—-</tspan>
+<tspan x="390" y="350"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Correo</tspan>:<tspan class="cc" fill="#616e7f"> .......................... </tspan><tspan class="value" fill="#a5d6ff">erickjoel16@hotmail.com</tspan></tspan>
+<tspan x="390" y="370"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">LinkedIn</tspan>:<tspan class="cc" fill="#616e7f"> ................ </tspan><tspan class="value" fill="#a5d6ff">linkedin.com/in/erickjoelmoreno</tspan></tspan>
+<tspan x="390" y="390" class="cc" fill="#616e7f">. </tspan>
+<tspan x="390" y="410">- GitHub Stats --------------------------------------------—-</tspan>
+<tspan x="390" y="430"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Repos</tspan>:<tspan class="cc" id="dots_repos" fill="#616e7f"> ................................................ </tspan><tspan class="value" id="stat_repos" fill="#a5d6ff">13</tspan></tspan>
+<tspan x="390" y="450" id="row_commits"></tspan>
+<tspan x="390" y="470" id="row_loc"></tspan>
+<tspan x="390" y="490"></tspan>
+<tspan x="390" y="510"></tspan>
+</text>
+</svg>
