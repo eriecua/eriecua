@@ -48,7 +48,7 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="50"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Nombre</tspan>:<tspan class="cc" fill="#616e7f"> ..................................... </tspan><tspan class="value" fill="#a5d6ff">Erick Moreno</tspan></tspan>
 <tspan x="390" y="70"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Rol</tspan>:<tspan class="cc" fill="#616e7f"> ................................ </tspan><tspan class="value" fill="#a5d6ff">Ingeniero Industrial</tspan></tspan>
 <tspan x="390" y="90"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Enfoque</tspan>:<tspan class="cc" fill="#616e7f"> ............................... </tspan><tspan class="value" fill="#a5d6ff">Analista de Datos</tspan></tspan>
-<tspan x="390" y="110"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Uptime</tspan>.<tspan class="key" fill="#ffa657">GitHub</tspan>:<tspan class="cc" id="dots_uptime" fill="#616e7f"> .......................... </tspan><tspan class="value" id="stat_uptime" fill="#a5d6ff">5 meses, 29 días</tspan></tspan>
+<tspan x="390" y="110"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Uptime</tspan>.<tspan class="key" fill="#ffa657">GitHub</tspan>:<tspan class="cc" id="dots_uptime" fill="#616e7f"> ........................... </tspan><tspan class="value" id="stat_uptime" fill="#a5d6ff">6 meses, 0 días</tspan></tspan>
 <tspan x="390" y="130"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Formación</tspan>:<tspan class="cc" fill="#616e7f"> ...................... </tspan><tspan class="value" fill="#a5d6ff">Universidad de Guayaquil</tspan></tspan>
 <tspan x="390" y="150"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Graduación</tspan>:<tspan class="cc" fill="#616e7f"> ......................................... </tspan><tspan class="value" fill="#a5d6ff">2025</tspan></tspan>
 <tspan x="390" y="170" class="cc" fill="#616e7f">. </tspan>
@@ -65,7 +65,7 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="390" class="cc" fill="#616e7f">. </tspan>
 <tspan x="390" y="410">- GitHub Stats --------------------------------------------—-</tspan>
 <tspan x="390" y="430"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Repos</tspan>:<tspan class="cc" id="dots_repos" fill="#616e7f"> ................................................ </tspan><tspan class="value" id="stat_repos" fill="#a5d6ff">13</tspan></tspan>
-<tspan x="390" y="450" id="row_commits"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Commits</tspan>:<tspan class="cc" fill="#616e7f"> ........................................... </tspan><tspan class="value" fill="#a5d6ff">5,415</tspan></tspan>
+<tspan x="390" y="450" id="row_commits"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Commits</tspan>:<tspan class="cc" fill="#616e7f"> ........................................... </tspan><tspan class="value" fill="#a5d6ff">5,416</tspan></tspan>
 <tspan x="390" y="470" id="row_loc"><tspan class="cc" fill="#616e7f">. </tspan><tspan class="key" fill="#ffa657">Líneas de código</tspan>:<tspan class="cc" fill="#616e7f"> .............................. </tspan><tspan class="value" fill="#a5d6ff">1,840,554</tspan></tspan>
 <tspan x="390" y="490" />
 <tspan x="390" y="510" />
